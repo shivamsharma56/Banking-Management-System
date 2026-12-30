@@ -2,6 +2,14 @@
 
 A menu-driven console application written in C for managing simple bank accounts. Account records are stored in a binary file (`account.dat`), so they remain available after the program is closed.
 
+## 🎥 Demo Video
+
+
+
+https://github.com/user-attachments/assets/3524469b-6cf9-48a1-8968-3addf5f650e9
+
+
+
 ## ✨ Features
 
 | Option | Feature | Description |
